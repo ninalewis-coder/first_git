@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form & Schedule</title>
+    <link rel="stylesheet" href="style6_NinaLewis.css">
+</head>
+<body>
+    <header>
+        <h1>Contact Me</h1>
+    </header>
+
+    <section id="contact">
+        <form action="" method="post">
+            <label for="first_name">First Name:</label><br>
+            <input type="text" name="first_name" id="first_name" required><br><br>
+
+            <label for="last_name">Last Name:</label><br>
+            <input type="text" name="last_name" id="last_name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="text" name="email" id="email" required><br><br>
+
+            <label for="phone">Cell Number:</label><br>
+            <input type="tel" name="phone" id="phone" minlength="10" maxlength="10" title="10 digits, no separators"><br><br>
+
+            <label for="subject">Subject</label><br>
+            <select name="subject" id="subject" required>
+                <option value="">--Select a subject--</option>
+                <option value="first_time">First Time</option>
+                <option value="follow_up">Follow Up Appointment</option>
+                <option value="routine">Routine Check-up</option>
+                <option value="other">Other</option>
+            </select><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea name="message" id="message" rows="5" required></textarea><br>
+
+            <input type="submit" value="Sent Message" class="submit">
+        </form>
+    </section>
+
+    <header>
+        <h2>Available Appointment Times</h2>
+    </header>
+
+    <div id="schedule">
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Morning</th>
+                    <th>Afternoon</th>
+                    <th>Evening</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>9:00 - 10:00</td>
+                    <td>13:00 - 14:00</td>
+                    <td>17:00 - 18:00</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>-</td>
+                    <td>13:00 - 14:00</td>
+                    <td>17:00 - 18:00</td>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>9:00 - 10:00</td>
+                    <td>13:00 - 14:00</td>
+                    <td>-</td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>17:00 - 18:00</td>
+                </tr>
+                 <tr>
+                    <td>Friday</td>
+                   <td>9:00 - 10:00</td>
+                    <td>-</td>
+                    <td>17:00 - 18:00</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

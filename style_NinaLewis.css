@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+body{
+    margin: 0px;
+}
+h1{
+    text-align: center;
+    font-family: "Cinzel", serif;
+    font-size:  24px;
+    font-weight: 600;
+    font-style: normal;
+    color: #2c3e50;
+}
+
+.navigation_bar ul{
+    list-style-type: none;
+    background-color: #333;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+
+.navigation_bar a{
+    text-align: center;
+    color: #3498db;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+}
+.navigation_bar a:hover{
+     background-color: #0e0e0e;
+     text-decoration: underline #3498db;
+}
+.navigation_bar li{
+    float: left;
+}
+
+section{
+    margin: 20px;
+    max-width: 800px;
+    font-family: Arial, sans-serif;
+    
+}
+
+h2{
+    text-align: left;
+    font-family: "Cinzel", serif;
+    font-size: 20px;
+    font-weight: 600;
+    font-style: normal;
+    color: #2c3e50;
+}
